@@ -1,0 +1,13 @@
+# Godot 4
+.godot/
+*.translation
+export_presets.cfg
+*.tmp
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.log
+
+# Graphify temp sidecars
+graphify-out/.graphify_*
